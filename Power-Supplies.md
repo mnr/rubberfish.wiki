@@ -1,5 +1,5 @@
 # Power is more difficult than I thought
-Supplying the big mouth billy bass & raspberry pi with the right flavors of power is something of a challenge. There are three systems you need to consider: the three fish motors, the sound amplifier, and the raspberry pi.
+Supplying this project with the right flavors of power is something of a challenge. There are three systems to consider: the fish motors, the sound amplifier, and the raspberry pi.
 
 The fish motors are happiest at about 6 to 7.5 volts and seem to want about 1 watt. The raspberry pi needs 5 vdc (no more, no less) and about 1 watt - more if it is also supplying usb or ethernet. The amp burns about 2 watts. All told, that's about four or five watts.
 
