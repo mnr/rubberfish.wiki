@@ -9,3 +9,8 @@ My original idea was to use the power supply recommended for the billy bass. It'
 The power supply I found supplied 7.5 vdc (at this point, I was unaware I needed to worry about amps) - which was fine for the fish motors - but not so fine for the raspberry pi, which requires 5vdc. Not to worry - I can use the LM7805 5vdc solid-state voltage regulator. Hooking it up is simplicity itself; voltage in, ground, 5vdc out. I breadboarded this up, fed 5 volts to the Raspberry pi via GPIO pin 4 and it booted! 
 
 Until the LM7805 overheated and tripped it's internal circuit breaker. The LM7805 handles 1.5 amps, which should be fine for the Rpi - but the power supply was only supplying about 800 ma. Something had to give, fortunately it was the LM7805, which will reset when it cools down. 
+
+### _Am I overthinking this? Is there a more obvious way to do this?_
+## Attempt #2 - Two power supplies
+
+## Attempt #3 - USB hub
