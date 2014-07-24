@@ -46,12 +46,14 @@ The two middle blocks are separated by a trough. Each column of holes above the 
 It doesn't matter what arrangement you settle on, but try to group things logically and leave some elbow room for other components. In this photo, from left to right, I've connected pushbutton, optical sensor,  motor, motor, motor. (Don't fret about which motor is head, tail or mouth, we'll figure that in a minute.) Power comes in to common bus, positive across the top, ground across the bottom. 
 
 Note that on each motor, one lead is connected to the positive bus, the other lead is connected to a vertical breadboard line. Now you're set to figure out which motor is which - and amuse yourself.
+
 <img src="https://raw.githubusercontent.com/wiki/mnr/rubberfish/images/voltagetomotor_betterlight.jpg" width="500px">
+
 Connect the red and black lines to a power supply (You'll see these on the far right side of the breadboard, top line is red, bottom line is black). Set up the BMBB so the flopping that is about to happen won't tip over your coffee. Activating the motors is as simple as running a patch from one of the motor breadboard lines down to the ground. In this case, current is flowing from the positive (top row) to the motor, then back to the breadboard top pin of five, the through the black patch wire (bottom pin of five in the same column as the motor connection) then to the bottom (ground) row of pins. 
 
 Moving the top connector of the black patch wire to different columns will produce something like this...
 
-<iframe width="560" height="315" src="//www.youtube.com/embed/rDOqp7PffsQ" frameborder="0" allowfullscreen></iframe>
+<a href="http://youtu.be/rDOqp7PffsQ?list=UU7YfGSql4xCH31tct3dCRTg"><img src="https://raw.githubusercontent.com/wiki/mnr/rubberfish/images/voltagetomotor_betterlight.jpg" width="500px"></a>
 
 All I'm doing is placing the wire in one of the columns corresponding to the bmbb motor wire, pulling it out, then placing it in another column. Note that I'm using a 7.5 volt power supply - see the discussion about power supplies elsewhere. 
 
