@@ -12,5 +12,6 @@ This first image shows the result of gutting the box. It's really that easy - ta
 
 Don't worry about which wires control what motors - that can be figured out later. All of the other wires are self-obvious.
 
-I used a sharpie to mark the placement of the battery case. This is to prevent placement of parts in a way that would prevent replacing the back.
+I used a sharpie to mark the placement of the battery case. This is to remind me not to place parts in a way that would block parts attached to the back.
 
+<img src="https://raw.githubusercontent.com/wiki/mnr/rubberfish/images/theback.jpg" width="500px">
