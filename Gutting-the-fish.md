@@ -53,7 +53,7 @@ Connect the red and black lines to a power supply (You'll see these on the far r
 
 Moving the top connector of the black patch wire to different columns will produce something like this...
 
-<a href="http://youtu.be/rDOqp7PffsQ?list=UU7YfGSql4xCH31tct3dCRTg"><img src="https://raw.githubusercontent.com/wiki/mnr/rubberfish/images/voltagetomotor_betterlight.jpg" width="500px"></a>
+<a href="http://youtu.be/rDOqp7PffsQ?list=UU7YfGSql4xCH31tct3dCRTg"><img src="https://raw.githubusercontent.com/wiki/mnr/rubberfish/images/fishmoviepreview.png" width="500px"></a>
 
 All I'm doing is placing the wire in one of the columns corresponding to the bmbb motor wire, pulling it out, then placing it in another column. Note that I'm using a 7.5 volt power supply - see the discussion about power supplies elsewhere. 
 
