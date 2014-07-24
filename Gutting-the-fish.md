@@ -1,4 +1,4 @@
-Prepping a Big Mouth Billy Bass is easy. No more difficult than cleaning a real fish.
+Prepping a Big Mouth Billy Bass is no more difficult than cleaning a real fish and a lot less messy.
 
 You'll need:
 * Wire cutters
@@ -10,7 +10,7 @@ This first image shows the result of gutting the box. It's really that easy - ta
 
 <img src="http://drive.google.com/uc?export=view&id=0B2m-j5PR-PnnRWRTRUl0dGlpWmM" width="500px">
 
-Don't worry too much about which wires control what motors - that can be figured out later. All of the other wires are self-obvious.
+Don't worry about which wires control what motors - that can be figured out later. All of the other wires are self-obvious.
 
 I used a sharpie to mark the placement of the battery case. This is to prevent placement of parts in a way that would prevent replacing the back.
 
