@@ -25,12 +25,15 @@ There's a couple of things to note about this photo. First and most obvious is t
 You'll also note two little square things on the right side. Those are little rubber feet (LRB)...
 <img src="https://raw.githubusercontent.com/wiki/mnr/rubberfish/images/rubberfeet.jpg" width="500px">
 I bought these at Hankin Hardware - they come four to a sheet, about 12 to a pack. The back of these feet is peel-off adhesive. I stick them on the plastic case and use them as screw attachment points. The two you see line up with the screw attachment points in the RPi. There are also LRB at each corner of the breadboard. A screw goes through the breadboard and into the LRB. Like so...
+
 <img src="https://raw.githubusercontent.com/wiki/mnr/rubberfish/images/installRpi.jpg" width="500px">
 
 Next - connect everything to the breadboard. 
+
 <img src="https://raw.githubusercontent.com/wiki/mnr/rubberfish/images/connectpowermotors_close_vertical.jpg" width="300px">
 
 Note that my breadboard may be different from yours. On mine, it's easiest to think of this as four regions. 
+
 1. The entire top row of holes - just the top line - 1 deep
 2. The top block of holes - 5 deep by the entire width
 3. The second block of holes - 5 deep by the entire width
@@ -44,7 +47,12 @@ It doesn't matter what arrangement you settle on, but try to group things logica
 
 Note that on each motor, one lead is connected to the positive bus, the other lead is connected to a vertical breadboard line. Now you're set to figure out which motor is which - and amuse yourself.
 <img src="https://raw.githubusercontent.com/wiki/mnr/rubberfish/images/voltagetomotor_betterlight.jpg" width="500px">
-Connect the red and black lines to a power supply (You'll see these on the far right side of the breadboard, top line is red, bottom line is black). Set up the BMBB so the flopping that is about to happen won't tip over your coffee. Activating the motors is as simple as running a patch from one of the motor breadboard lines down to the ground. In this case, current is flowing from the positive (top row) to the motor, then back to the breadboard top pin of five, the through the black patch wire (bottom pin of five in the same column as the motor connection) then to the bottom (ground) row of pins. Moving the top connector of the black patch wire to different columns will produce something like this...
-<img src="https://raw.githubusercontent.com/wiki/mnr/rubberfish/images/voltagetomotordemo.mp4" width="500px">
+Connect the red and black lines to a power supply (You'll see these on the far right side of the breadboard, top line is red, bottom line is black). Set up the BMBB so the flopping that is about to happen won't tip over your coffee. Activating the motors is as simple as running a patch from one of the motor breadboard lines down to the ground. In this case, current is flowing from the positive (top row) to the motor, then back to the breadboard top pin of five, the through the black patch wire (bottom pin of five in the same column as the motor connection) then to the bottom (ground) row of pins. 
+
+Moving the top connector of the black patch wire to different columns will produce something like this...
+
+<iframe width="560" height="315" src="//www.youtube.com/embed/rDOqp7PffsQ" frameborder="0" allowfullscreen></iframe>
+
+All I'm doing is placing the wire in one of the columns corresponding to the bmbb motor wire, pulling it out, then placing it in another column. Note that I'm using a 7.5 volt power supply - see the discussion about power supplies elsewhere. 
 
 
