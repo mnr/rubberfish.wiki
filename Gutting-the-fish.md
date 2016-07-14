@@ -51,10 +51,12 @@ Note that on each motor, one lead is connected to the positive bus, the other le
 
 Connect the red and black lines to a power supply (You'll see these on the far right side of the breadboard, top line is red, bottom line is black). Set up the BMBB so the flopping that is about to happen won't tip over your coffee. Activating the motors is as simple as running a patch from one of the motor breadboard lines down to the ground. In this case, current is flowing from the positive (top row) to the motor, then back to the breadboard top pin of five, the through the black patch wire (bottom pin of five in the same column as the motor connection) then to the bottom (ground) row of pins. 
 
-Moving the top connector of the black patch wire to different columns will produce something like this...
+Moving the top connector of the black patch wire to different columns will produce actions shown in this movie...
 
 <a href="http://youtu.be/rDOqp7PffsQ?list=UU7YfGSql4xCH31tct3dCRTg"><img src="https://raw.githubusercontent.com/wiki/mnr/rubberfish/images/fishmoviepreview.png" width="500px"></a>
 
 All I'm doing is placing the wire in one of the columns corresponding to the bmbb motor wire, pulling it out, then placing it in another column. Note that I'm using a 7.5 volt power supply - see the discussion about power supplies elsewhere. 
+
+At this point, you're ready to start placing some components.
 
 

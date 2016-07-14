@@ -3,7 +3,7 @@ Supplying this project with the right flavors of power is something of a challen
 
 * The fish motors are happiest at about 6 to 7.5 volts and seem to want about 1 watt. 
 * The raspberry pi needs 5 vdc (no more, no less) and about 1 watt - more if it is also supplying usb or ethernet. 
-* The amp burns about 2 watts. All told, that's about four or five watts.
+* The audio amp burns about 2 watts. All told, that's about four or five watts.
 
 My eventual goal is to have this project self-contained, supplying power with a battery. Rather than tackle the battery problem at the same time as tackling the programming and hardware problems, I'm opting to use wall warts as an temporary solution. 
 
@@ -28,3 +28,12 @@ If I was willing to provide the fish motors with five volts, then I could power 
 I had a USB cable I was willing to sacrifice and another with a RPi-compatible micro-USB connector. For now, I have a USB hub plugged into the wall with two cables running into the fish. One connector goes directly to the RPi, another goes to the breadboard.
 
 The Raspberry Pi is delighted with this arrangement. The fish isn't as energetic as it might be with 7.5 volts, but it manages. The amplifier could be louder - but is sufficient for a fish.
+
+## Attempt #4
+The fish just isn't impressive at 7.5 volts. The mouth opens up - but the tail and head barely move. I need something different.
+
+I wandered down to [Freegeek](http://www.freegeek.org/), the source of all Portland Surplus Electronics goodness. Seriously - if you're in Portland, stop by and salivate.
+
+Low and behold, they have power supplies from Microsoft labeled X802882-004 - XBOX 360 power supplies. These $5 beauties put out 5vsb (aka +5vdc) and 12 vdc - and about a bazillion watts. This thing is WAAAAYYYY overbuilt for our purposes - but will work. 
+
+The cable is shielded with metal mesh and foil. Inside of this EMF prison is three black wires, three yellow wires, a red wire and a blue wire. The small red wire supplies +5v, the blue wire is the standby. You'll need to supply the blue wire with +5v to get the power supply to move from yellow (standby) to green (active) - at which point you will find +12vdc waiting for you between the ground and yellow wires.
