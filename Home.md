@@ -2,7 +2,7 @@ There is nothing funnier than watching a Big Mouth Billy Bass narrate Richard Ni
 
 [!["Checkers Speech"](http://img.youtube.com/vi/Ze2rUdZPSJA/0.jpg)](http://www.youtube.com/watch?v=Ze2rUdZPSJA). 
 
-But man - this has been and continues to be a long road. This wiki records my efforts to link a big mouth billy bass to a Raspberry Pi. 
+But man - this project is a long road. I'll record my efforts on this wiki as I link a big mouth billy bass to a Raspberry Pi. 
 
 This is essentially a robotics project and has three main parts:
 * Motors and Sensors
