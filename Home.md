@@ -1,2 +1,6 @@
-# Raspberry Pi and the cheapest robotics platform you're likely to find anywhere
+This wiki records my work on linking a big mouth billy bass to a Raspberry Pi.
+
+
+
+
 
