@@ -2,17 +2,17 @@ There is nothing funnier than watching a Big Mouth Billy Bass narrate Richard Ni
 
 [!["Checkers Speech"](http://img.youtube.com/vi/Ze2rUdZPSJA/0.jpg)](http://www.youtube.com/watch?v=Ze2rUdZPSJA). 
 
-But man - this project is a long road. I'll record my efforts on this wiki as I link a big mouth billy bass to a Raspberry Pi. 
+But man - this project is more complex than I anticipated. I'll record my efforts on this wiki as I link a big mouth billy bass to a Raspberry Pi. 
 
-This is essentially a robotics project and has three main parts:
+This is a robotics project with three main parts:
 * Motors and Sensors
 * Control electronics
 * Control software
 
-I'm not an expert on any of these three elements, so this continues to be a huge learning experience for me.
+I'm not an expert on any of these three elements, so this continues to be a huge learning experience for me. You'll see things that are naive and amateurish. Please chime in with corrections - I appreciate the lessons.
 
 # Motors and Sensors
-The Big Mouth Billy Bass has three motors. Other versions of the bass have two motors.
+The Big Mouth Billy Bass I'm using has three motors. Other versions of the bass have two motors. Chose wisely. The first part of the project is [cutting away the unnecessary parts](Gutting-the-fish), leaving the fish and motors accessible.
 
 # Control Electronics
 Obviously, this entire project is built around a Raspberry Pi and the RPi GPIO. However, the Raspberry Pi doesn't have any analog outputs or inputs, it isn't able to directly drive a motor and it isn't a good choice for real-time response. Any one of these three capabilities are going to require external electronics.
