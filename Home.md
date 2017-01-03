@@ -18,7 +18,7 @@ Likewise, the webcam USB cable threads down through the same hole.
 
 The front panel has a salvaged switch plate from a bathroom heater. It has switches for "Vent", "Light" and "Heat". The front panel also has a voltage meter able to show from zero to fifteen volts.
 
-[![Box Front Panel]](https://github.com/mnr/rubberfish/wiki/images/fishbox_front_panel.jpg | width=500)
+[![Box Front Panel]](https://raw.githubusercontent.com/wiki/mnr/rubberfish/images/fishbox_front_panel.jpg | width=500)
 
 On the left side is a speaker grill.
 
