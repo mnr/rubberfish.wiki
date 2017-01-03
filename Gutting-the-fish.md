@@ -15,3 +15,5 @@ At this point, you'll need to decide how to mount the fish. I have access to woo
 <img src="https://github.com/mnr/rubberfish/wiki/images/fishOnStand.jpg" width="300px">
 
 The lower box contains the power supply and circuitry. The tower displays the fish and is topped with a USB webcam. 
+
+Also visible in this picture is a switch plate with three SPST switches and a voltage meter. I'll use these for something later.
