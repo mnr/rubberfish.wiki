@@ -22,7 +22,7 @@ The front panel has a salvaged [switch](Reading-the-switch) plate from a bathroo
 
 <img src="https://github.com/mnr/rubberfish/wiki/images/fishbox_front_panel.jpg" width="500px">
 
-On the left side is a speaker grill.
+On the left side is a speaker grill. Behind the grill is a small speaker, powered by a [5 watt amplifier](Audio).
 
 <img src="https://github.com/mnr/rubberfish/wiki/images/fishbox_left_side.jpg" width="500px">
 
@@ -38,7 +38,7 @@ Obviously, this entire project is built around a Raspberry Pi and the [RPi GPIO]
 Fish motors are controlled with ...
 The mouth is controlled ...
 Speaking status is ...
-[Switch plate with Vent, Light and Heat](gpio_pinout)
+[Switch plate with Vent, Light and Heat](Reading-the-switch)
 The Voltage meter is controlled with ...
 The webcam ...
 
