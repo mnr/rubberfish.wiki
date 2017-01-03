@@ -12,7 +12,9 @@ This is a robotics project with three main parts:
 I'm not an expert on any of these three elements, so this continues to be a huge learning experience for me. You'll see things that are naive and amateurish. Please chime in with corrections - I appreciate the lessons.
 
 # Motors and Sensors
-The Big Mouth Billy Bass I'm using has three motors. Other versions of the bass have two motors. Chose wisely. The first part of the project is [cutting away the unnecessary parts](Gutting-the-fish), leaving the fish and motors accessible.
+The Big Mouth Billy Bass I'm using has three motors. Other versions of the bass have two motors. Chose wisely. The first part of the project is [cutting away the unnecessary parts](Gutting-the-fish), leaving the fish and motors accessible. Because of the way the top of the box slides off of the bottom of the box, I needed to be able to disconnect the fish from the circuits in the box. To do this, I've used a surplus [DB9 connector](FishtoDB9pinout). The 3 sets of fish wires are attached to the cable, which then threads down the middle of the pyramid and through a hole in the lid.
+
+Likewise, the webcam USB cable threads down through the same hole.
 
 # Control Electronics
 Obviously, this entire project is built around a Raspberry Pi and the RPi GPIO. However, the Raspberry Pi doesn't have any analog outputs or inputs, it isn't able to directly drive a motor and it isn't a good choice for real-time response. Any one of these three capabilities are going to require external electronics.
