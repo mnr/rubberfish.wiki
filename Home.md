@@ -20,6 +20,10 @@ The front panel has a salvaged switch plate from a bathroom heater. It has switc
 
 The front panel also has a voltage meter able to show from zero to fifteen volts.
 
+On the left side is a speaker grill.
+
+On the back is a cable port and access to the ATX power supply.
+
 # Control Electronics
 Obviously, this entire project is built around a Raspberry Pi and the RPi GPIO. However, the Raspberry Pi doesn't have any analog outputs or inputs, it isn't able to directly drive a motor and it isn't a good choice for real-time response. Any one of these three capabilities are going to require external electronics.
 
