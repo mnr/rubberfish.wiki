@@ -1,8 +1,8 @@
 There is nothing funnier than watching a Big Mouth Billy Bass narrate Richard Nixon's "Checkers Speech."
 
-[!["Checkers Speech"](http://img.youtube.com/vi/Ze2rUdZPSJA/0.jpg)](http://www.youtube.com/watch?v=Ze2rUdZPSJA). 
+[!["Checkers Speech"](http://img.youtube.com/vi/Ze2rUdZPSJA/0.jpg)](http://www.youtube.com/watch?v=Ze2rUdZPSJA).
 
-But man - this project is more complex than I anticipated. I'll record my efforts on this wiki as I link a big mouth billy bass to a Raspberry Pi. 
+But man - this project is more complex than I anticipated. I'll record my efforts on this wiki as I link a big mouth billy bass to a Raspberry Pi.
 
 This is a robotics project with three main parts:
 * Physical Parts (the fish, camera and box)
@@ -16,13 +16,19 @@ The Big Mouth Billy Bass I'm using has three motors. Other versions of the bass 
 
 Likewise, the webcam USB cable threads down through the same hole.
 
-The front panel has a salvaged switch plate from a bathroom heater. It has switches for "Vent", "Light" and "Heat".
+The front panel has a salvaged switch plate from a bathroom heater. It has switches for "Vent", "Light" and "Heat". The front panel also has a voltage meter able to show from zero to fifteen volts.
 
-The front panel also has a voltage meter able to show from zero to fifteen volts.
+![Box Front Panel](https://github.com/mnr/rubberfish/wiki/images/fishbox_front_panel.jpg | width=500)
 
 On the left side is a speaker grill.
 
+![Box Front Panel](https://github.com/mnr/rubberfish/wiki/images/fishbox_left_side.jpg | width=500)
+
+
 On the back is a cable port and access to the ATX power supply.
+
+![Box Front Panel](https://github.com/mnr/rubberfish/wiki/images/fishbox_back_panel.jpg | width=500)
+
 
 # Control Electronics
 Obviously, this entire project is built around a Raspberry Pi and the RPi GPIO. However, the Raspberry Pi doesn't have any analog outputs or inputs, it isn't able to directly drive a motor and it isn't a good choice for real-time response. Any one of these three capabilities are going to require external electronics.
@@ -36,8 +42,3 @@ The webcam ...
 
 
 # Control Software
-
-
-
-
-
