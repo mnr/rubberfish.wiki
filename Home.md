@@ -5,13 +5,13 @@ There is nothing funnier than watching a Big Mouth Billy Bass narrate Richard Ni
 But man - this project is more complex than I anticipated. I'll record my efforts on this wiki as I link a big mouth billy bass to a Raspberry Pi. 
 
 This is a robotics project with three main parts:
-* Motors and Sensors
+* Physical Parts (the fish, camera and box)
 * Control electronics
 * Control software
 
 I'm not an expert on any of these three elements, so this continues to be a huge learning experience for me. You'll see things that are naive and amateurish. Please chime in with corrections - I appreciate the lessons.
 
-# Motors and Sensors
+# Physical Parts
 The Big Mouth Billy Bass I'm using has three motors. Other versions of the bass have two motors. Chose wisely. The first part of the project is [cutting away the unnecessary parts](Gutting-the-fish), leaving the fish and motors accessible. Because of the way the top of the box slides off of the bottom of the box, I needed to be able to disconnect the fish from the circuits in the box. To do this, I've used a surplus [DB9 connector](FishtoDB9pinout). The 3 sets of fish wires are attached to the cable, which then threads down the middle of the pyramid and through a hole in the lid.
 
 Likewise, the webcam USB cable threads down through the same hole.
