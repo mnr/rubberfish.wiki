@@ -10,6 +10,8 @@ This first image shows the result of gutting the box. It's really that easy - ta
 
 There are five sets of wires. The wires coming out of the middle of the enclosure are obviously for the fish motors. There is also a switch and photo-resistor with two wires apiece.
 
-Now you'll need to decide how to mount the fish. I have access to woodworking tools, so I chose to entirely remove the fish from the base and build something new. Here's what I've done:
+At this point, you'll need to decide how to mount the fish. I have access to woodworking tools, so I chose to entirely remove the fish from the base and build something new. Here's what I've done:
 
 <img src="https://github.com/mnr/rubberfish/wiki/images/fishOnStand.jpg" width="300px">
+
+The lower box contains the power supply and circuitry. The tower displays the fish and is topped with a USB webcam. 
