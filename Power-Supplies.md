@@ -33,6 +33,6 @@ I wandered down to [Freegeek](http://www.freegeek.org/), the source of all Portl
 
 <img src="https://github.com/mnr/rubberfish/wiki/images/atx_power_midsize.jpg" width="500px" alt="Public Domain, https://commons.wikimedia.org/w/index.php?curid=85443">
 
-In the end, this is what I went for. It solves a lot of problems with power. Unfortunately, it's large and can't be installed in the standard base of the bass. 
+In the end, this is what I went for. It solves a lot of problems with power. Unfortunately, it's large and can't be installed in the standard wall-mount base. 
 
 At some point, I'll learn how to do this with batteries. For now, it's a sufficient trade-off.
