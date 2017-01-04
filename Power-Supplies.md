@@ -16,6 +16,8 @@ The power supply I found supplied 7.5 vdc (at this point, I was unaware I needed
 
 Well...until the LM7805 overheated and tripped it's internal circuit breaker. The LM7805 handles 1.5 amps, which should be fine for the Rpi - but the wall wart was only supplying about 800 ma. Something had to give, fortunately it was the LM7805, which will reset when it cools down. 
 
+By the way, I found a lot of discussions about using two LM7805 chips in parallel to increase the amount of available current. This is a really bad idea since it is likely that one LM7805 will output a different voltage or current than another - resulting in back current and a fried circuit. 
+
 ## Attempt #2 - Two power supplies
 If I can't be clever with an LM7805, I might just as well surrender (temporarily) to the idea of two wall warts - one per power requirement. This sort of worked - but still didn't supply the necessary current if I plugged things into the RPi USB - especially a WiFi USB adapter.
 
