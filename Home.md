@@ -35,7 +35,8 @@ On the back is a cable port and access to the ATX power supply.
 # Control Electronics
 Obviously, this entire project is built around a Raspberry Pi and the [RPi GPIO](Raspberry-Pi-GPIO-Pinout). However, the Raspberry Pi doesn't have any analog outputs or inputs, it isn't able to directly drive a motor and it isn't a good choice for real-time response. Any one of these three capabilities are going to require external electronics.
 
-Fish motors are controlled with ...
+* The Fish Mouth is driven by feeding audio from one channel of the [amplifier](Audio) to a [TL082 Op Amp](TL082-Op-Amp) to an [L293 Half-H driver](L293-Quadruple-Half-H-Motor-Driver).
+* The Fish Head and Tail motors are controlled with an [L293 Half-H driver](L293-Quadruple-Half-H-Motor-Driver)
 The mouth is controlled ...
 Speaking status is ...
 [Switch plate with Vent, Light and Heat](Reading-the-switch)
