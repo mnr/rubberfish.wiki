@@ -12,6 +12,8 @@ My original idea was to use the power supply recommended for the billy bass. It'
 
 The power supply I found supplied 7.5 vdc (at this point, I was unaware I needed to worry about amps) - which was fine for the fish motors - but not so fine for the Raspberry Pi, which requires 5vdc. Not to worry - I figured I could use the LM7805 5vdc solid-state voltage regulator. Hooking it up is simplicity itself; voltage in, ground, 5vdc out. I bread-boarded this up, fed 5 volts to the Raspberry pi via GPIO pin 4 and it booted! Whoo hoo - I'm a genius!
 
+<img src="http://1.bp.blogspot.com/-0niDXcNTd74/U7wgKBepW8I/AAAAAAAAR6k/JH8FW0v5bwM/s1600/dkcydf1404837810.jpg" width="500px">
+
 Well...until the LM7805 overheated and tripped it's internal circuit breaker. The LM7805 handles 1.5 amps, which should be fine for the Rpi - but the wall wart was only supplying about 800 ma. Something had to give, fortunately it was the LM7805, which will reset when it cools down. 
 
 ## Attempt #2 - Two power supplies
@@ -30,6 +32,8 @@ The fish just isn't impressive at 7.5 volts. The mouth opens up - but the tail a
 I wandered down to [Freegeek](http://www.freegeek.org/), the source of all Portland Surplus Electronics goodness. Seriously - if you're in Portland, stop by and salivate.
 
 At Freegeek, they have $10 ATX power supplies. ATX supplies 3.3 volts, 5 volts, and 12 volts with 45 watts. Way more than what I could ever use. The power is clean, so the amplifier isn't noisy and the Raspberry Pi doesn't lack for wattage. 
+
+<img src="https://github.com/mnr/rubberfish/wiki/images/atx_power.jpg" width="500px" alt="Public Domain, https://commons.wikimedia.org/w/index.php?curid=85443">
 
 In the end, this is what I went for. It solves a lot of problems with power. Unfortunately, it's large and can't be installed in the standard base of the bass. 
 
