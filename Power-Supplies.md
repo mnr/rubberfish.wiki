@@ -29,11 +29,9 @@ The Raspberry Pi is happy with this arrangement. The fish isn't as energetic as 
 ## Attempt #4
 The fish just isn't impressive at 7.5 volts. The mouth opens up - but the tail and head barely move. I need something different.
 
-I wandered down to [Freegeek](http://www.freegeek.org/), the source of all Portland Surplus Electronics goodness. Seriously - if you're in Portland, stop by and salivate.
+I wandered down to [Freegeek](http://www.freegeek.org/), the source of all Portland Surplus Electronics goodness. Seriously - if you're in Portland, stop by and salivate. At Freegeek, they have $10 ATX power supplies. ATX supplies 3.3 volts, 5 volts, and 12 volts with 45 watts. Way more than what I could ever use. The power is clean, so the amplifier isn't noisy and the Raspberry Pi doesn't lack for wattage. 
 
-At Freegeek, they have $10 ATX power supplies. ATX supplies 3.3 volts, 5 volts, and 12 volts with 45 watts. Way more than what I could ever use. The power is clean, so the amplifier isn't noisy and the Raspberry Pi doesn't lack for wattage. 
-
-<img src="https://github.com/mnr/rubberfish/wiki/images/atx_power.jpg" width="500px" alt="Public Domain, https://commons.wikimedia.org/w/index.php?curid=85443">
+<img src="https://github.com/mnr/rubberfish/wiki/images/atx_power.jpg" width="510px" alt="Public Domain, https://commons.wikimedia.org/w/index.php?curid=85443">
 
 In the end, this is what I went for. It solves a lot of problems with power. Unfortunately, it's large and can't be installed in the standard base of the bass. 
 
