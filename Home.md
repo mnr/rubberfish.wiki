@@ -38,8 +38,8 @@ Obviously, this entire project is built around a Raspberry Pi and the [RPi GPIO]
 * The Fish Mouth is driven by feeding audio from one channel of the [amplifier](Audio) to a [TL082 Op Amp](TL082-Op-Amp) to an [L293 Half-H driver](L293-Quadruple-Half-H-Motor-Driver).
 * The [Raspberry Pi GPIO](Raspberry-Pi-GPIO-Pinout) can tell if the fish is [speaking](Audio).
 * The Fish Head and Tail motors are controlled by the [Raspberry Pi GPIO](Raspberry-Pi-GPIO-Pinout) and an [L293 Half-H driver](L293-Quadruple-Half-H-Motor-Driver)
-* [Switch plate with Vent, Light and Heat](Reading-the-switches)
-* The Voltage meter is controlled with ...
+* Reading the front panel [switches](Reading-the-switches) is pretty basic.
+* The [voltage meter](Controlling-the-voltage-meter) is controlled with a [PCF8591 A2D module](PCF8591-Analog-to-Digital-Module)
 * The [webcam](Camera-And-Vision) ...
 
 
