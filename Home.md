@@ -44,5 +44,5 @@ Obviously, this entire project is built around a Raspberry Pi and the [RPi GPIO]
 
 
 # Control Software
-* Text to Speech
+* [Text to Speech](Text-to-Speech)
 * Speech to Text
