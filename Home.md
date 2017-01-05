@@ -39,7 +39,7 @@ Obviously, this entire project is built around a Raspberry Pi and the [RPi GPIO]
 * The [Raspberry Pi GPIO](Raspberry-Pi-GPIO-Pinout) can tell if the fish is [speaking](Audio).
 * The Fish Head and Tail motors are controlled by the [Raspberry Pi GPIO](Raspberry-Pi-GPIO-Pinout) and an [L293 Half-H driver](L293-Quadruple-Half-H-Motor-Driver)
 * Reading the front panel [switches](Reading-the-switches) is pretty basic.
-* The [voltage meter](Controlling-the-voltage-meter) is controlled with a [PCF8591 A2D module](PCF8591-Analog-to-Digital-Module)
+* The [voltage meter](PCF8591-AtoD-and-the-voltage-meter) is controlled with a [PCF8591 A2D module](PCF8591-AtoD-and-the-voltage-meter)
 * The [webcam](Camera-And-Vision) is standard USB.
 
 
