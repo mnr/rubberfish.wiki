@@ -1,4 +1,15 @@
-## about this document
+The voltage meter on the front panel of the circuit box is controlled by 
+
+npn transistor
+
+<img src="https://github.com/mnr/rubberfish/wiki/images/pcf8591.jpg" width=500px">
+
+<img src="https://github.com/mnr/rubberfish/wiki/images/voltageMeter.jpg" width=500px">
+
+<img src="https://github.com/mnr/rubberfish/wiki/images/transistorGain.jpg" width=500px">
+
+
+
 
 uxcell PCF8591 AD DA Converter Module Analog to Digital to Conversion
 
