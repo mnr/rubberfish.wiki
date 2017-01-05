@@ -7,6 +7,7 @@ npn transistor
 <img src="https://github.com/mnr/rubberfish/wiki/images/voltageMeter.jpg" width=500px">
 
 <img src="https://github.com/mnr/rubberfish/wiki/images/transistorGain.jpg" width=500px">
+My gratitude to [Backyard Brains](https://backyardbrains.com/experiments/transistorDesign)
 
 
 
