@@ -12,5 +12,9 @@ For output, I've connected:
 
 Having a stereo audio amplifier allows me to control the volume separately from the sensitivity of the mouth.
 
-
 I also use the microphone built into the Logitech web cam.
+
+# Detecting if the fish is speaking
+In order to synchronize the movement of the head and tail with the words being spoken, I need to know if the fish is actually speaking. Since the audio is being supplied via the Raspberry Pi, I'll know something is happening. But it's going to be handy to have hardware confirmation.
+
+As of December 2016, I've grabbed the signal to the mouth motor as it comes off of the [op-amp](TL082-Op-Amp). The TL082 has two op amps in the package and I use the second op-amp to isolate the signal which then feeds into the [RPi GPIO](Raspberry-Pi-GPIO-Pinout).
