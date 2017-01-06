@@ -27,7 +27,7 @@ On the left side is a speaker grill. Behind the grill is a small speaker, powere
 <img src="https://github.com/mnr/rubberfish/wiki/images/fishbox_left_side.jpg" width="500px">
 
 
-On the back is a cable port and access to the ATX power supply.
+On the back is a cable port and access to the [ATX power supply](Power-Supplies).
 
 <img src="https://github.com/mnr/rubberfish/wiki/images/fishbox_back_panel.jpg" width="500">
 
