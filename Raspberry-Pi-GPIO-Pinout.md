@@ -10,7 +10,7 @@ Assuming that box_controls.py has been run
 | 7 | 7 | 4 | out | Head |
 | 9 |  |  | gnd |  |
 | 11 | 0 | 17 | out | Tail |
-| 13 | 2 | 27 | in | speaking? |
+| 13 | 2 | 27 | in | is the fish speaking? |
 
 ## Even number pins (right side of GPIO)
 
