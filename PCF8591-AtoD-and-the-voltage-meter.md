@@ -1,4 +1,5 @@
 The voltage meter on the front panel doesn't actually mean what you might think. The meter doesn't show any meaningful voltage - instead, it's controlled by the Raspberry Pi and can indicate anything it's programmed to show.
+
 <img src="https://github.com/mnr/rubberfish/wiki/images/voltageMeter.jpg" width=300px">
 
 The connection between RPi and the voltage meter is a PCF8591 Analog to Digital module and a transistor.
@@ -15,30 +16,30 @@ To get a wider range, I used a small NPN transistor to boost the signal. Using t
 
 (My gratitude to [Backyard Brains](https://backyardbrains.com/experiments/transistorDesign) )
 
-I'm considering changing the display in the voltage meter to something like "
+I'm considering changing the display in the voltage meter to something like "Extrovert ... Introvert" or an emotional scale.
 
+## configure the Raspberry Pi
+### install i2ctools
+If you don't already have i2ctools, you'll want to install them.
 
+`apt-get update`
 
+`apt-get install i2c-tools`
 
+### use i2cdetect to check that the module is online
+`i2cdetect -y 1`
 
+You should see the board appear at 0x48
 
+### use i2cget and i2cset to test values
+`i2cget -y 1 0x48` will read Ain1
 
+`i2cget -y 2 0x48` will read Ain2
 
-|---|---|---|---|
-|---|---|---|---|
-| voltage meter | Analog Out | gnd |  |
-|  | Analog in 3 | gnd |  |
-|  | Analog in 2 | Input 2 |  |
-|  | Analog in 1 | Input 1 |  |
-|  | Analog in 0 | Input 0 |  |
-.
+`i2cget -y 3 0x48` will read Ain3
 
-
-## configuring the board
-
-## communicating with the device
+`i2cset -y 1 0x48 0x41 0xff` will send a voltage out of Aout/DAC. Change the last byte from 0x00 to 0xFF to change the voltage
 
 # References
-
-2. [control code for the PCF8591](http://blog.chrysocome.net/2012/12/i2c-analog-to-digital-converter.html)
-3. [more control code for the PCF8591]( http://brainfyre.wordpress.com/2012/10/25/pcf8591-yl-40-ad-da-module-review/)
+1. [control code for the PCF8591](http://blog.chrysocome.net/2012/12/i2c-analog-to-digital-converter.html)
+2. [more control code for the PCF8591]( http://brainfyre.wordpress.com/2012/10/25/pcf8591-yl-40-ad-da-module-review/)
