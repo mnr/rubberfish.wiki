@@ -8,7 +8,7 @@ For input, I've connected the Raspberry Pi audio to the PAM8406.
 
 For output, I've connected:
 * One channel to a small speaker inside the circuit box. 
-* The other channel is used to provide a signal to drive the mouth. This signal goes to an op amp, which then drives the motor. I can control the sensitivity of the mouth by changing the volume of the audio amplifier. 
+* The other channel is used to provide a signal to drive the mouth. This signal goes to an [op amp](TL082-Op-Amp), which then [drives the motor](L293-Quadruple-Half-H-Motor-Driver). I can control the sensitivity of the mouth by changing the volume of the audio amplifier. 
 
 Having a stereo audio amplifier allows me to control the volume separately from the sensitivity of the mouth.
 
