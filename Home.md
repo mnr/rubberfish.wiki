@@ -18,7 +18,7 @@ The Big Mouth Billy Bass I'm using has three motors. Other versions of the bass 
 
 Likewise, the [webcam](Camera-And-Vision) USB cable threads down through the same hole.
 
-The front panel has a salvaged [switch](Reading-the-switches) plate from a bathroom heater. It has switches for "Vent", "Light" and "Heat". The front panel also has a [voltage meter](Controlling-the-voltage-meter) able to show from zero to fifteen volts.
+The front panel has a salvaged [switch](Reading-the-switches) plate from a bathroom heater. It has switches for "Vent", "Light" and "Heat". The front panel also has a [voltage meter](PCF8591-AtoD-and-the-voltage-meter) able to show from zero to fifteen volts.
 
 <img src="https://github.com/mnr/rubberfish/wiki/images/fishbox_front_panel.jpg" width="500px">
 
