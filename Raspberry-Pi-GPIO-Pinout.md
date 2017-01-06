@@ -10,7 +10,7 @@ Assuming that box_controls.py has been run
 | 7 | 7 | 4 | out | Head |
 | 9 |  |  | gnd |  |
 | 11 | 0 | 17 | out | Tail |
-| 13 | 2 | 27 | in | is the fish speaking? |
+| 13 | 2 | 27 | in | is the fish speaking? [TL082](TL082-Op-Amp) |
 
 ## Even number pins (right side of GPIO)
 
