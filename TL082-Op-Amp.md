@@ -1,5 +1,10 @@
+The [TL082 Integrated Circuit](http://www.ti.com/lit/ds/symlink/tl082-n.pdf
+) contains two op amps:
 
-http://www.ti.com/lit/ds/symlink/tl082-n.pdf
+One op amp is used to parse the audio and provide a signal for the mouth to open and close
+
+The second op am is used to isolate that signal and then feed it to the Raspberry Pi to detect if the fish is talking.
+
 
 | pin | TL082 | TL082 | pin |
 |---|---|---|---|
