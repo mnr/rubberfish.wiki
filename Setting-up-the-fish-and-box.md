@@ -4,20 +4,20 @@ The fish wifi shows up at 10.0.0.31
 I have not installed vnc. Instead, use "ssh pi@10.0.0.31"
 
 # Startup
-https://debian-administration.org/article/28/Making_scripts_run_at_boot_time_with_Debian
-
-/etc/init.d/fish_config.sh is started as part of the init process
-
-bmbb_fish.py is initiated by fish_config.sh - as part of bmbb_fish.py __init__
+I've created a startup file that handles a bunch of tasks. It's called fish_config.sh and is run from /etc/init.d/fish_config.sh. Here's [instructions](https://debian-administration.org/article/28/Making_scripts_run_at_boot_time_with_Debian) on how this works.
 
 # python installs
-supports I2C which is used by the PCF8591 AtoD module
+setting up support for I2C which is used by the PCF8591 AtoD module
 
-`pip3 install smbus2` 
-`pip install smbus2`
+pip install works on my macintosh - but not the raspberry pi
+`pip3 install smbus2`  and  `pip install smbus2`
+
+On raspberry pi, [use](https://www.abelectronics.co.uk/kb/article/1/i2c--smbus-and-raspbian-linux):
+
+`sudo apt-get install python-smbus python3-smbus python-dev python3-dev`
 
 ---
-I don't think I'll use this stuff, but keeping it around just in case
+I don't think I'll use stuff below this line, but keeping it around just in case
 ## Set Up pyttsx
 
 ## pyttsx is the text-to-speech tool. ##
