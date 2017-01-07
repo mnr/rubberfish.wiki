@@ -10,7 +10,7 @@ I'm using a [uxcell PCF8591 AD DA Converter Module](https://www.amazon.com/dp/B0
 
 To drive the voltage meter, I originally connected the Aout/DAC directly to the voltage meter. Since I am feeding the board (Vcc) 3.3 vdc, the voltage meter showed between zero and three volts. I was hoping for a wider range.
 
-To get a wider range, I used a small NPN transistor to boost the signal. Using the schematic below, I feed 12 vdc to Vcc and the Aout/DAC signal to the input (base) of the transistor. The output signal then goes to the voltage meter. I now get a display range between 3 vdc and 11 vdc (roughly).
+To get a wider range, I used a small NPN transistor to boost the signal. Using the schematic below, I feed 12 vdc to Vcc and the Aout/DAC signal to the input (base) of the transistor. The output signal then goes to the voltage meter. I now get a display range between 3 vdc to 9 vdc (roughly).
 
 <img src="https://github.com/mnr/rubberfish/wiki/images/transistorGain.jpg" width=300px">
 
