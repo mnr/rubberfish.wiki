@@ -9,10 +9,12 @@ I have not installed vnc. Instead, use "ssh pi@10.0.0.31"
 bmbb_fish.py is initiated by fish_config.sh - as part of bmbb_fish.py __init__
 
 # python installs
-`pip3 install smbus2` supports I2C which is used by the PCF8591 AtoD module
+supports I2C which is used by the PCF8591 AtoD module
 
+`pip3 install smbus2` 
 
-# I don't think I'll use this stuff, but keeping it around just in case
+---
+I don't think I'll use this stuff, but keeping it around just in case
 ## Set Up pyttsx
 
 ## pyttsx is the text-to-speech tool. ##
