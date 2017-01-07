@@ -1,15 +1,15 @@
-General Notes
-======
+# General Notes
 The fish wifi shows up at 10.0.0.31
 
 I have not installed vnc. Instead, use "ssh pi@10.0.0.31"
 
-Startup
-======
+# Startup
 /etc/init.d/fish_config.sh is started as part of the init process
 
 bmbb_fish.py is initiated by fish_config.sh - as part of bmbb_fish.py __init__
 
+# python installs
+`pip3 install smbus2` supports I2C which is used by the PCF8591 AtoD module
 
 
 
