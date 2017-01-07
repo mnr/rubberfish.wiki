@@ -22,7 +22,7 @@ I'm considering changing the display in the voltage meter to something like "Ext
 Connecting to the PCF8591 involves:
 * [enabling I2C](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial#i2c-on-pi) on the Raspberry Pi
 * Connecting the GPIO I2C pins to the PCF8591 (described above)
-* Check to see that I2C is working (use i2c-tools as described below and at [John's Linux Blog](1. [control code for the PCF8591](http://blog.chrysocome.net/2012/12/i2c-analog-to-digital-converter.html)))
+* Check to see that I2C is working (use i2c-tools as described below and at [John's Linux Blog](http://blog.chrysocome.net/2012/12/i2c-analog-to-digital-converter.html))
 * Create some code to drive the PCF8591
 
 ## install i2ctools
