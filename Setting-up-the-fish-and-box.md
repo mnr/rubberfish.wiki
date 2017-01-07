@@ -16,6 +16,8 @@ On raspberry pi, [use](https://www.abelectronics.co.uk/kb/article/1/i2c--smbus-a
 
 `sudo apt-get install python-smbus python3-smbus python-dev python3-dev`
 
+which installs [this](https://pypi.python.org/pypi/smbus-cffi/0.5.1).
+
 ---
 I don't think I'll use stuff below this line, but keeping it around just in case
 ## Set Up pyttsx
