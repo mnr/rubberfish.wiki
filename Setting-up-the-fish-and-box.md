@@ -12,9 +12,8 @@ bmbb_fish.py is initiated by fish_config.sh - as part of bmbb_fish.py __init__
 `pip3 install smbus2` supports I2C which is used by the PCF8591 AtoD module
 
 
-
-Set Up pyttsx
-======
+# I don't think I'll use this stuff, but keeping it around just in case
+## Set Up pyttsx
 
 ## pyttsx is the text-to-speech tool. ##
 
