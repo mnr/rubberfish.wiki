@@ -1,4 +1,13 @@
-    sudo apt-get install espeak
+# attempts with microsoft bing
+[Microsoft Bing Text-to-speech](https://www.microsoft.com/cognitive-services/en-us/Speech-api/documentation/API-Reference-REST/BingVoiceOutput#Introduction)
+
+[subscription keys here](https://www.microsoft.com/cognitive-services/en-us/subscriptions)
+
+[github sample code](https://github.com/Microsoft/Cognitive-Speech-TTS/tree/master/Samples-Http)
+
+# attempts with espeak
+
+`sudo apt-get install espeak`
 
 If you are using python 2
 
