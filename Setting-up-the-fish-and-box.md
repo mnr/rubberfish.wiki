@@ -6,7 +6,17 @@ I have not installed vnc. Instead, use "ssh pi@10.0.0.31"
 # Startup
 I've created a startup file that handles a bunch of tasks. It's called fish_config.sh and is run from /etc/init.d/fish_config.sh. Here's [instructions](https://debian-administration.org/article/28/Making_scripts_run_at_boot_time_with_Debian) on how this works.
 
-# python installs
+# Install SQLite
+Used to queue text to speech
+
+[instructions on installing SQLite](http://www.scienceprog.com/using-sqlite-in-raspberry-pi/) and [using it with python](http://www.scienceprog.com/working-with-sqlite-in-raspberry-pi-using-python-3/)
+
+`sudo apt-get install sqlite3`
+
+The database is set up inside of fish_config.sh
+
+
+# Install I2C
 setting up support for I2C which is used by the PCF8591 AtoD module
 
 pip install works on my macintosh - but not the raspberry pi
