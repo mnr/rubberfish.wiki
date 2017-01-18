@@ -18,6 +18,7 @@ To implement this, I'm going to try SQLite. A record will look like:
 * BLOB - wav file to be spoken
 
 The process is broken into three parts:
+
 1. `bmbb_fish.fishSays` - queue speech requests to SQLite. Two arguments: priority and phrase
 2. `do_TTS.py &` - sweeps SQLite for phrases that need to be converted to audio, handles the conversion, then inserts the BLOB into the record
 3.  `speakNextPhrase.py &` - pulls the next phrase from SQLite and plays it. When that phrase is finished, delete it from SQLite and get the next phrase. If there are no phrases to speak, then wait until there are.
