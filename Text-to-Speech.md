@@ -32,6 +32,8 @@ a common function to queue speech requests to SQLite. It has two arguments: prio
 4. It is throttled to 20 requests per minute. 
 5. Bing requires an authentication token which expires every ten minutes. do_TTS checks to ensure it has a valid token every six minutes. If not, it gets a new one.
 6. voice gender is currently chosen by one of the front panel switches
+7. Phrases are broken into multiple sentences
+8. Questions are provided with `<prosody pitch="high">`
 
 ## `speakNextPhrase.py &`
 1. pulls the next phrase from SQLite and plays it. 
