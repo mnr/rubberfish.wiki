@@ -20,9 +20,23 @@ To implement this, I'm using SQLite. A record looks like:
 
 The process is broken into three code chunks:
 
-1. `bmbb_fish.fishSays` - a common function to queue speech requests to SQLite. It has two arguments: priority and the string to speak.
-2. `do_TTS.py &` - sweeps SQLite for phrases that need to be converted to audio, handles the conversion, then inserts the BLOB into the record. If there is a problem with the conversion service, the return code is stashed in the record. `do_TTS` constantly loops through the records, selecting a list of strings with no blobs. It is throttled to 20 requests per minute. Bing requires an authentication token which expires every ten minutes. do_TTS checks to ensure it has a valid token every six minutes. If not, it gets a new one.
-3.  `speakNextPhrase.py &` - pulls the next phrase from SQLite and plays it. When that phrase is finished, delete it from SQLite and get the next phrase. 
+## `bmbb_fish.fishSays()`
+
+a common function to queue speech requests to SQLite. It has two arguments: priority and the string to speak.
+
+## `do_TTS.py &`
+
+1. sweeps SQLite for phrases that need to be converted to audio, handles the conversion, then inserts the BLOB into the record. 
+2. If there is a problem with the conversion service, the return code is stashed in the record. 
+3. `do_TTS` constantly loops through the records, selecting a list of strings with no blobs. 
+4. It is throttled to 20 requests per minute. 
+5. Bing requires an authentication token which expires every ten minutes. do_TTS checks to ensure it has a valid token every six minutes. If not, it gets a new one.
+6. voice gender is currently chosen by one of the front panel switches
+
+## `speakNextPhrase.py &`
+1. pulls the next phrase from SQLite and plays it. 
+2. Triggers movement of head and tail
+2. When that phrase is finished, delete it from SQLite and get the next phrase. 
 
 
 # notes on microsoft bing Text-to-speech
