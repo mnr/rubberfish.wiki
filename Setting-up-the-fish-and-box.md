@@ -31,6 +31,8 @@ which installs [this](https://pypi.python.org/pypi/smbus-cffi/0.5.1).
 # install nltk
 [information on installing the natural language tool kit](http://www.nltk.org/install.html)
 
+Be sure to do a pip3 version as well as pip
+
 ---
 I don't think I'll use stuff below this line, but keeping it around just in case
 ## Set Up pyttsx
