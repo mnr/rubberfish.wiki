@@ -28,6 +28,9 @@ On raspberry pi, [use](https://www.abelectronics.co.uk/kb/article/1/i2c--smbus-a
 
 which installs [this](https://pypi.python.org/pypi/smbus-cffi/0.5.1).
 
+# install nltk
+[information on installing the natural language tool kit](http://www.nltk.org/install.html)
+
 ---
 I don't think I'll use stuff below this line, but keeping it around just in case
 ## Set Up pyttsx
