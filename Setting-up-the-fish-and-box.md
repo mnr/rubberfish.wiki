@@ -29,9 +29,14 @@ On raspberry pi, [use](https://www.abelectronics.co.uk/kb/article/1/i2c--smbus-a
 which installs [this](https://pypi.python.org/pypi/smbus-cffi/0.5.1).
 
 # install nltk
-[information on installing the natural language tool kit](http://www.nltk.org/install.html)
+This was a bit problematic with incompleteread errors.
 
-Be sure to do a pip3 version as well as pip
+I was able to get it to install with `sudo easy_install3 -U nltk`
+
+[instal nltk](http://www.nltk.org/install.html)
+
+[Here's an alternative](https://www.raspberrypi.org/forums/viewtopic.php?f=9&t=6097)
+
 
 ---
 I don't think I'll use stuff below this line, but keeping it around just in case
