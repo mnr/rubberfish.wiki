@@ -33,6 +33,12 @@ This was a bit problematic with incompleteread errors.
 
 I was able to get it to install with `sudo easy_install3 -U nltk`
 
+I'm getting errors download punkt. If I do it by hand it works. But `nltk.data.find('punkt.zip')` is not finding it - even though it seems to be there. I've manually installed it and removed the error trapping in bmbb.__init_()
+
+I've moved nltk_data (which includes punkt) to /usr/share/nltk_data
+
+By the way - there are a lot of language support pickles that might be useless and can be deleted. search for "czech.pickle" and look in the associated PY3 directory.
+
 [instal nltk](http://www.nltk.org/install.html)
 
 [Here's an alternative](https://www.raspberrypi.org/forums/viewtopic.php?f=9&t=6097)
