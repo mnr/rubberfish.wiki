@@ -29,6 +29,10 @@ On raspberry pi, [use](https://www.abelectronics.co.uk/kb/article/1/i2c--smbus-a
 which installs [this](https://pypi.python.org/pypi/smbus-cffi/0.5.1).
 
 # install nltk
+I used this to break sentences up so that I could add prosody (ssml) support for question marks. Unfortunately, MS TTS doesn't appear to support Prosody (even though they claim to do so.) Adding `prosody pitch="high"` doesn't do anything. So I've removed all of the nltk support.
+
+In addition, loading nltk causes delays in __init__.
+
 This was a bit problematic with incompleteread errors.
 
 I was able to get it to install with `sudo easy_install3 -U nltk`
